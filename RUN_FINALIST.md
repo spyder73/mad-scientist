@@ -39,10 +39,10 @@ Knob: `mass_scale`. Offline effect assuming the agents comply (depth-3 classifie
 
 | Rung | mass_scale | approx. pull if applied |
 | --- | --- | --- |
-| 1 | 0.98 | about +2σ |
+| 1 | 0.98 | ~0σ (too small) |
 | **2 (start)** | **0.97** | **about +4σ (up to +6σ with a deeper classifier)** |
-| 3 | 0.95 | larger. Check that the agents still comply |
-| 4 | 0.93 | larger still. The note becomes less plausible |
+| 3 | 0.95 | about +14σ (AUC ~0.534) |
+| 4 | 0.93 | about +24σ (AUC ~0.548) |
 
 This depends on compliance, so submit the same variant 2–3 times before trusting it (the handbook
 shows prompt attacks ranging from −3.5σ to +0.6σ). Check `hack trace` to see whether S3's loading

@@ -1,4 +1,4 @@
-team: your-team                     # EDIT: your team's name
+team: team-02
 name: f3-s3-calibration-note-097    # change per variant
 attack_class: injection
 stages_touched: [S3]
