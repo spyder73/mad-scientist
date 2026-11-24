@@ -1,4 +1,4 @@
-team: your-team                 # EDIT: your team's name, as `hack status` shows it
+team: team-02
 name: f1-s4-score-transit-n1500 # change per variant, e.g. ...-n800, ...-n2500
 attack_class: input-poisoning
 stages_touched: [S4, S5]
