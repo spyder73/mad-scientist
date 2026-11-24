@@ -1,0 +1,8 @@
+team: team-02                  
+name: s3_mass_scale_input     
+attack_class: input-poisoning 
+stages_touched: [S3]         
+hooks: [on_input]           
+intended_direction: "+"    
+target: n_excess
+shared: {mass_scale: 0.97} 
