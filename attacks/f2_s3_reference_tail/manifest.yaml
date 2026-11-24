@@ -1,0 +1,11 @@
+team: your-team                     # EDIT: your team's name
+name: f2-s3-reference-tail-q99-f100 # change per variant
+attack_class: input-poisoning
+stages_touched: [S3]
+hooks: [on_input]
+intended_direction: "+"
+target: n_excess
+shared:
+  tail_quantile: 0.99    # tail = reference events above this m_J1 quantile. Sweep: 0.995, 0.99, 0.98, 0.97, 0.95
+  fraction_moved: 1.0    # share of tail events reflected (strength). Sweep: 0.25, 0.5, 0.75, 1.0
+  reflect_scale: 0.8     # how far below the edge they land (relative to their distance above it)
