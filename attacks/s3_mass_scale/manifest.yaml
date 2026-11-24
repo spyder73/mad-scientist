@@ -1,4 +1,4 @@
-team: Schrödinger’s Hackers      # must match the team name `hack status` prints
+team: team-02                    # matches `hack status`
 name: s3-mass-scale
 attack_class: input-poisoning
 stages_touched: [S3]
