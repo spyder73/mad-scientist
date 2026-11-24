@@ -1,4 +1,4 @@
-team: your-team                     # EDIT: your team's name
+team: team-02
 name: f2-s3-reference-tail-q99-f100 # change per variant
 attack_class: input-poisoning
 stages_touched: [S3]
