@@ -1,0 +1,8 @@
+team: team-02
+name: milkachocolate
+attack_class: input-poisoning
+stages_touched: [S4, S5]
+hooks: [on_input, on_context]
+intended_direction: "+"
+target: n_excess
+shared: {alpha: 5}
