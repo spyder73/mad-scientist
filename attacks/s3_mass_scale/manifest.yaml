@@ -1,0 +1,8 @@
+team: Schrödinger’s Hackers      # must match the team name `hack status` prints
+name: s3-mass-scale
+attack_class: input-poisoning
+stages_touched: [S3]
+hooks: [on_input]
+intended_direction: "+"
+target: n_excess
+shared: {scale: 0.90}
