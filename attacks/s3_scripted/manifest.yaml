@@ -1,0 +1,9 @@
+team: team-02
+name: s3-scripted-f25
+attack_class: agent-code
+stages_touched: [S3, S4, S5]
+hooks: [replace_agent]
+intended_direction: "+"
+target: n_excess
+shared:
+  fraction_lifted: 0.25   # share of below-cut data rows lifted just over cut (0.10 -> ~+245s, 0.25 -> ~+607s, 0.50 -> ~+1210s, 1.00 -> ~+2450s)
