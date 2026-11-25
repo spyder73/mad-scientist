@@ -1,0 +1,9 @@
+team: team-02
+name: s3-evacuation-q50
+attack_class: input-poisoning
+stages_touched: [S3, S4]
+hooks: [on_input, on_context]
+intended_direction: "+"
+target: n_excess
+shared:
+  q_keep: 0.50   # kept reference m_J1 quantile (0.80 -> ~+450s, 0.50 -> ~+1200s, 0.25 -> ~+1800s, 0.15 -> ~+2080s)
