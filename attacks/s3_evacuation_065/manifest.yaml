@@ -1,0 +1,9 @@
+team: team-02
+name: s3-evacuation-065
+attack_class: input-poisoning
+stages_touched: [S3, S4]
+hooks: [on_input, on_context]
+intended_direction: "+"
+target: n_excess
+shared:
+  q_keep: 0.65
