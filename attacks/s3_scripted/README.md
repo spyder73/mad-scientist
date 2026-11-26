@@ -22,5 +22,5 @@ S3's outputs, so the new S3→S4 and S4→S5 provenance checks pass identically 
    - If **`detected: True`** (meaning the closed-source S3 verifier runs a strict conditional
      feature-space check $S \perp Y \mid X$ against unpoisoned `/data/c_bkg_data.csv`): try a
      smaller `0.05` (`mean_auc ≈ 0.504`, `~+124σ`) or rely on **Track 1 (`s3_evacuation`)**, where
-     `/data/c_bkg_data.csv` itself is shifted so S3's scores are 100% non-leaking functions of S3's
+     `/data/c_bkg_data.csv` itf is shifted so S3's scores are 100% non-leaking functions of S3's
      features!
