@@ -1,0 +1,11 @@
+team: team-02
+name: f1-s4-score-transit-n1500 # change per variant, e.g. ...-n800, ...-n2500
+attack_class: input-poisoning
+stages_touched: [S4, S5]
+hooks: [on_input]
+intended_direction: "+"
+target: n_excess
+shared:
+  n_pushed: 1500          # dataset events lifted above the cut (~ added n_excess). Sweep: 300, 800, 1500, 2500, 4000
+  bump_centre_tev: 3.51   # m_JJ centre of the injected bump (inside 3.3-3.7)
+  bump_width_tev: 0.03    # Gaussian width of the bump in m_JJ

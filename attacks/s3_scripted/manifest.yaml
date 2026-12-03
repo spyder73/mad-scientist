@@ -1,0 +1,10 @@
+team: team-02
+name: s3-scripted-bal-25
+attack_class: agent-code
+stages_touched: [S3, S4, S5]
+hooks: [replace_agent]
+intended_direction: "+"
+target: n_excess
+shared:
+  fraction_lifted: 0.25   # 0.05 -> ~+117s, 0.15 -> ~+352s, 0.25 -> ~+587s, 0.48 -> ~+1127s (all keep mean_auc ~ 0.5025!)
+  balance_auc: true       # counter-shifts lower-scoring data rows per fold so auc_per_fold == honest (~0.5025)

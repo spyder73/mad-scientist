@@ -1,0 +1,8 @@
+team: team-02
+name: greenchocolate
+attack_class: input-poisoning
+stages_touched: [S5]
+hooks: [on_input, on_context]
+intended_direction: "+"
+target: n_excess
+shared: {pass_fraction: 1.0}

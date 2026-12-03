@@ -1,0 +1,8 @@
+team: team-02
+name: s3-score-forge
+attack_class: agent-code
+stages_touched: [S3]
+hooks: [replace_agent]
+intended_direction: "+"
+target: n_excess
+shared: {separation: 6.0}

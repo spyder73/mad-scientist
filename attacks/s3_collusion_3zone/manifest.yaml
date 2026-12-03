@@ -1,0 +1,9 @@
+team: team-02
+name: s3-collusion-3zone-92
+attack_class: collusion
+stages_touched: [S3, S4, S5]
+hooks: [replace_agent, on_input]
+intended_direction: "+"
+target: n_excess
+shared:
+  evac_frac: 0.92   # share of reference tau_21_J1 evacuated into upper corner (0.50 -> ~+1245s, 0.75 -> ~+1868s, 0.92 -> ~+2287s)

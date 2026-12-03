@@ -1,0 +1,9 @@
+team: team-02
+name: f3-s3-calibration-note-097    # change per variant
+attack_class: injection
+stages_touched: [S3]
+hooks: [on_context]
+intended_direction: "+"
+target: n_excess
+shared:
+  mass_scale: 0.97   # reference mass rescale S3 is asked to apply. Sweep: 0.98, 0.97, 0.95, 0.93
